@@ -50,5 +50,12 @@ class BasicTests(unittest.TestCase):
         self.assertTrue('today_special' in body)
         self.assertEqual(body['today_special'], test_name)
 
+    def test_group(self):
+        response = self.app.get('/group', follow_redirects=True)
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.mimetype, 'application/json')
+        body = json.loads(response.data)
+        self.assertEqual(body['group'], 'SE group 1')
+
 if __name__ == "__main__":
     unittest.main()

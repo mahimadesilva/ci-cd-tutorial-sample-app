@@ -17,3 +17,7 @@ def menu():
         body = { "error": "Sorry, the service is not available today." }
         status = 404
     return jsonify(body), status
+
+@app.route('/group')
+def group():
+    return jsonify({ "group": "SE group 1" })
