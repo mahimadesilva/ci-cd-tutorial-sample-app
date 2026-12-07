@@ -115,3 +115,7 @@ dmypy.json
 
 # Local databases
 *.db
+
+# Assignment instructions PDF
+Assignment 02_ CI_CD Pipeline Setup and Demonstration.pdf
+
